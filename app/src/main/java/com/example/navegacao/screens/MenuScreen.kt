@@ -36,7 +36,7 @@ fun MenuScreen(navController: NavController) {
             .padding(32.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(16.dp)){
-        Button(onClick = {navController.navigate("perfil/maria")},
+        Button(onClick = {navController.navigate("perfil/maria/23")},
             colors = ButtonDefaults.buttonColors(
                 containerColor =  Color.White   ),
             modifier = Modifier.fillMaxWidth()
@@ -58,7 +58,7 @@ fun MenuScreen(navController: NavController) {
                     fontSize = 20.sp,
                     color = Color.Black)
             }
-            Button(onClick = {navController.navigate("login")},
+            Button(onClick = {navController.popBackStack()},
                 colors = ButtonDefaults.buttonColors(
                     containerColor =  Color.White   ),
                 modifier = Modifier.fillMaxWidth()
